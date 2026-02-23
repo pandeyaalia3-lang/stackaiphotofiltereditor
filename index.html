@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Photo Editor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html">Editor</a>
+        <a href="portfolio.html">Portfolio</a>
+    </nav>
+    <div class="container">
+        <div class="upload-area">
+            <input type="file" id="imageUpload" accept="image/*">
+            <label for="imageUpload">Upload Image</label>
+        </div>
+        <canvas id="canvas"></canvas>
+        <div class="controls">
+            <div class="slider-group">
+                <label>Brightness</label>
+                <input type="range" id="brightness" min="0" max="200" value="100">
+            </div>
+            <div class="slider-group">
+                <label>Contrast</label>
+                <input type="range" id="contrast" min="0" max="200" value="100">
+            </div>
+            <div class="slider-group">
+                <label>Saturation</label>
+                <input type="range" id="saturation" min="0" max="200" value="100">
+            </div>
+            <div class="slider-group">
+                <label>Blur</label>
+                <input type="range" id="blur" min="0" max="20" value="0">
+            </div>
+            <div class="effect-buttons">
+                <button id="grayscale">Grayscale</button>
+                <button id="sepia">Sepia</button>
+                <button id="reset">Reset</button>
+            </div>
+        </div>
+        <button id="download">Download Edited Image</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
